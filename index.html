@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<!--
+  PORTFOLIO — typeset like an academic paper. One file, no fonts to load,
+  no scripts, no dependencies. It just works, anywhere, offline.
+
+  TO EDIT: search this file for the word  EDIT  and replace the [ ... ] text.
+  Project links use href="#" — replace with your YouTube / paper URLs.
+-->
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tafita Roberto Rajaonarivony — Electrical Engineering</title> <!-- EDIT -->
+  <style>
+    :root {
+      --paper: #fcfcfa;
+      --ink: #1a1a1a;
+      --soft: #555;
+      --link: #1a4f8a;
+      --rule: #dcdcd6;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 18px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: clamp(48px, 9vw, 90px) 24px
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-decoration-thickness: .06em
+    }
+
+    a:hover {
+      color: var(--ink)
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 2px
+    }
+
+    .skip {
+      position: absolute;
+      left: -999px
+    }
+
+    .skip:focus {
+      left: 24px;
+      top: 16px;
+      background: var(--ink);
+      color: #fff;
+      padding: 6px 12px;
+      text-decoration: none
+    }
+
+    /* ---- Title block ---- */
+    header {
+      text-align: center;
+      margin: 0 0 44px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid var(--rule)
+    }
+
+    h1 {
+      font-weight: 600;
+      font-size: clamp(28px, 5vw, 36px);
+      line-height: 1.15;
+      margin: 0 0 12px;
+      letter-spacing: -.01em
+    }
+
+    .affil {
+      font-size: 16px;
+      color: var(--soft);
+      margin: 0;
+      font-style: italic
+    }
+
+    .date {
+      font-size: 14px;
+      color: var(--soft);
+      margin: 14px 0 0;
+      letter-spacing: .04em
+    }
+
+    /* ---- Abstract ---- */
+    .abstract {
+      font-size: 16.5px;
+      line-height: 1.66;
+      margin: 0 0 40px;
+      color: #2a2a2a;
+      padding: 0 clamp(0px, 4vw, 28px)
+    }
+
+    .abstract .lab {
+      font-variant: small-caps;
+      letter-spacing: .06em;
+      font-weight: 600;
+      color: var(--ink)
+    }
+
+    /* ---- Sections ---- */
+    section {
+      margin: 0 0 36px
+    }
+
+    h2 {
+      font-weight: 600;
+      font-size: 19px;
+      margin: 0 0 12px;
+      letter-spacing: .01em
+    }
+
+    h2 .n {
+      color: var(--soft);
+      font-weight: 400;
+      margin-right: .5em
+    }
+
+    p {
+      margin: 0 0 1.05em
+    }
+
+    p:last-child {
+      margin-bottom: 0
+    }
+
+    /* ---- Projects ---- */
+    ol.projects {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      counter-reset: proj
+    }
+
+    ol.projects>li {
+      margin: 0 0 20px;
+      padding: 0 0 0 30px;
+      position: relative
+    }
+
+    ol.projects>li::before {
+      counter-increment: proj;
+      content: "§ " counter(proj);
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--soft);
+      font-size: 14px;
+      line-height: 1.9
+    }
+
+    .ptitle {
+      font-weight: 600
+    }
+
+    .pdesc {
+      display: block;
+      color: #333;
+      font-size: 16.5px;
+      margin-top: 1px
+    }
+
+    .plink {
+      font-size: 15px
+    }
+
+    /* ---- Simple inline lists ---- */
+    .run {
+      margin: 0
+    }
+
+    .run b {
+      font-weight: 600
+    }
+
+    /* ---- Contact ---- */
+    .contact p {
+      margin: 0 0 .35em
+    }
+
+    .contact .k {
+      display: inline-block;
+      min-width: 96px;
+      color: var(--soft)
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--rule);
+      text-align: center;
+      font-size: 14px;
+      color: var(--soft);
+      font-style: italic
+    }
+
+    @media print {
+      a {
+        color: var(--ink)
+      }
+
+      body {
+        background: #fff
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <main class="page">
+
+    <!-- ===== TITLE ===== -->
+    <header>
+      <h1>Tafita Roberto Rajaonarivony</h1> <!-- EDIT -->
+      <p class="affil">Electrical Engineering · Second-Year Undergraduate</p> <!-- EDIT -->
+      <p class="date">North Hills, California — 2026</p> <!-- EDIT -->
+    </header>
+
+    <!-- ===== ABSTRACT ===== -->
+    <p class="abstract">
+      <span class="lab">Abstract.</span>
+      <!-- EDIT: two or three sentences. This is your one-paragraph summary. -->
+      I am an Electrical Engineering who is passionate about RF and power systems.
+      I value simplicity and reliability as an aspiring engineer because I believe in that way, the work can be a little easier for everyone. 
+      I am currently at Los Angeles Pierce College but transferring to a 4 year university soon to get my bachelors in EE and maybe Physics.  
+    
+    </p>
+
+    <!-- ===== 1. ABOUT ===== -->
+    <section id="about">
+      <h2><span class="n">1.</span>Background</h2>
+      <!-- EDIT -->
+      <p>I am from Madagascar and I came to the USA in January 2024 to pursue a degree in Electrical Engineering. I am currently a 2nd year student at Los Angeles Pierce College, there, I maintained a 3.5 GPA with A's in all my technical classes, experience as a math tutor, and experience building some cool EE related projects. </p>
+      <p></p>
+    </section>
+
+    <!-- ===== 2. PROJECTS ===== -->
+    <section>
+      <h2><span class="n">2.</span>Projects</h2>
+      <!-- EDIT each: title, one-line description, and the link URL.
+         Point the link at your YouTube video or your writeup/paper. -->
+      <ol class="projects">
+        <li>
+          <span class="ptitle">ECG Acquisition and Live Plotting </span>
+          <span class="pdesc">Using an instrumentaion amplifier, and an op amp, I managed to build a  ECG monitoring device that plots live with python using an Arduino as a DAQ board.</span>
+          <span class="plink"><a href="#">→ watch / read</a></span> 
+        </li>
+        <!-- <li>
+          <span class="ptitle">[ Project title ]</span>
+          <span class="pdesc">One line on what it is and what you proved.</span>
+          <span class="plink"><a href="#">→ watch / read</a></span> 
+        </li>
+        <li>
+          <span class="ptitle">[ Project title ]</span>
+          <span class="pdesc">One line on what it is and what you proved.</span>
+          <span class="plink"><a href="#">→ watch / read</a></span> 
+        </li> -->
+      </ol>
+    </section>
+
+    <!-- ===== 3. SKILLS & COURSEWORK ===== -->
+    <section>
+      <h2><span class="n">3.</span>Skills and Coursework</h2>
+      <!-- EDIT: plain prose lists. No tables, no clutter. -->
+      <p class="run"><b>Tools.</b> Circuit analysis (DC, AC, transient); C, Python,
+        and C++; microcontrollers and electronics.</p>
+      <p class="run"><b>Mathematics.</b> Calculus I–III, Differential Equations, Linear
+        Algebra.</p>
+      <p class="run"><b>Physics.</b> University mechanics; Electricity and Magnetism.</p>
+    </section>
+
+    <!-- ===== 4. CONTACT ===== -->
+    <section class="contact">
+      <h2><span class="n">4.</span>Contact</h2>
+      <!-- EDIT every line. -->
+      <p><span class="k">Email</span><a href="mailto:robertorajaonarivony14@gmail.com">robertorajaonarivony14@gmail.com</a></p>
+      <p><span class="k">Linkedin</span><a href="https://www.linkedin.com/in/roberto-rajaonarivony-56405122a/">https://www.linkedin.com/in/roberto-rajaonarivony/</a></p>
+       <!-- <p><span class="k">YouTube</span><a href="#">youtube.com/@yourchannel</a></p> -->
+      <p><span class="k">GitHub</span><a href="https://github.com/rRoberto-dDamnplock">https://github.com/rRoberto-dDamnplock</a></p>
+    </section>
+
+    <footer>
+      One plain file to rule them all, nothing to load and nothing to break. 
+    </footer>
+
+  </main>
+</body>
+
+</html>
